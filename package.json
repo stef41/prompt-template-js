@@ -1,0 +1,1 @@
+{"name":"prompt-template-js","version":"1.0.0","description":"Safe prompt templating engine with variable substitution and injection guards","main":"index.js","keywords":["llm","prompt","template","injection"],"author":"zacbbg","license":"MIT"}
